@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Thermal on Faust&#39;s Weblog</title>
+    <link>http://localhost:1313/tags/thermal/</link>
+    <description>Recent content in Thermal on Faust&#39;s Weblog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 22 May 2026 16:13:59 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/thermal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/notes/my-first-post/</link>
+      <pubDate>Fri, 22 May 2026 16:13:59 +0800</pubDate>
+      
+      <guid>http://localhost:1313/notes/my-first-post/</guid>
+      
+      <description>&lt;h2 id=&#34;热应力分析&#34;&gt;热应力分析&lt;/h2&gt;
+$$
+\Delta(\alpha\Delta T)_{SS} =\alpha_{C}(T_{C}-T_{0})-\alpha_{S}(T_{S}-T_{0})
+$$&lt;p&gt;
+&lt;/p&gt;
+$$
+\Delta(\alpha\Delta T)_{SS} =(\alpha_{C}-\alpha_{S})\cdot(T_{C}-T_{0})+\alpha_{S}(T_{C}-T_{S})
+$$&lt;p&gt;
+表面贴装器件的剪切热应变可按下式进行估计
+&lt;/p&gt;
+$$
+\gamma=(\alpha_{C}-\alpha_{S})(T_{C}-T_{0})L_{D}/H
+$$&lt;p&gt;
+因此，对于相同的器件和材料，有$\Delta\gamma \propto \Delta T$
+结合Englemaier模型的结果，可得出：
+&lt;/p&gt;
+$$
+N \propto (\Delta T)^{-m}
+$$&lt;p&gt;
+由加速因子的定义，可以得到对应的加速因子为
+&lt;/p&gt;
+$$
+AF=\frac{N_{use}}{N_{test}}=\frac{(\Delta T_{t})^{m_{t}}}{(\Delta T_{u})^{m_{u}}}
+$$</description>
+      
+    </item>
+    
+  </channel>
+</rss>
