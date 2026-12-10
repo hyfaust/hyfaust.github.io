@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Faust&#39;s Weblog</title>
+    <link>https://hyfaust.github.io/</link>
+    <description>Recent content on Faust&#39;s Weblog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 17 Dec 2026 22:07:29 +0800</lastBuildDate><atom:link href="https://hyfaust.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/20261217-220728-869/</link>
+      <pubDate>Thu, 17 Dec 2026 22:07:29 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/20261217-220728-869/</guid>
+      
+      <description>&lt;p&gt;我知道中质协很垃圾，但没想到这么垃圾&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/old-project/</link>
+      <pubDate>Thu, 17 Dec 2026 18:18:27 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/old-project/</guid>
+      
+      <description>&lt;p&gt;&lt;del&gt;几年前做的小项目，记录不充分，现在完全无法复现了。现在的我已经不清楚以前的我是怎么做到的了。&lt;/del&gt;
+下次一定写好开发日志。&lt;/p&gt;
+&lt;p&gt;找了一天成功复现，差点被AI带偏了。&lt;/p&gt;
+&lt;picture&gt;
+  &lt;source type=&#34;image/webp&#34; srcset=&#34;https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_afc6c2c062026c6e.webp 600w, https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_331768f0b59c2bef.webp 1200w, https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_fb1bc289781372ff.webp 1335w&#34; sizes=&#34;(max-width: 648px) calc(100vw - 3rem), 600px&#34;&gt;
+  &lt;img src=&#34;https://hyfaust.github.io/somniloquy/old-project/img_omp.png&#34; alt=&#34;&#34; style=&#34;width: 600px; max-width: 100%; height: auto;&#34; decoding=&#34;async&#34;&gt;
+&lt;/picture&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/zizek/</link>
+      <pubDate>Sun, 13 Dec 2026 12:12:46 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/zizek/</guid>
+      
+      <description>&lt;picture&gt;
+  &lt;source type=&#34;image/webp&#34; srcset=&#34;https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_b57a496dcc8e0605.webp 400w, https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_62cfe0a66ebd728a.webp 800w, https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_7c57e6ee4d5b6cd8.webp 1200w&#34; sizes=&#34;(max-width: 448px) calc(100vw - 3rem), 400px&#34;&gt;
+  &lt;img src=&#34;https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c.jpg&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto;&#34; decoding=&#34;async&#34;&gt;
+&lt;/picture&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/the-dispossessed/</link>
+      <pubDate>Sat, 12 Dec 2026 21:35:45 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/the-dispossessed/</guid>
+      
+      <description>&lt;p&gt;I will go to Abbenay and unbuild walls with empty hands.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>About</title>
+      <link>https://hyfaust.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hyfaust.github.io/about/</guid>
+      
+      <description>&lt;p&gt;📧 My email: &lt;a href=&#34;mailto:hyfaust@163.com&#34;&gt;hyfaust@163.com&lt;/a&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Friendship Links</title>
+      <link>https://hyfaust.github.io/link/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hyfaust.github.io/link/</guid>
+      
+      <description>&lt;h2 id=&#34;interesting-project--tools&#34;&gt;Interesting Project &amp;amp; Tools&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://seanwong17.github.io/Future-Style-Periodic-Table/&#34;&gt;元素周期表&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://hyfaust.github.io/RulerAndCompass/default.html&#34;&gt;尺规作图&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://hyfaust.github.io/LaTeXLive/html/index.html&#34;&gt;在线LaTeX公式编辑器-编辑器&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;my-project&#34;&gt;My Project&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://hyfaust.github.io/turing-learn/&#34;&gt;图灵机模拟&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;组图工具：&lt;a href=&#34;https://github.com/hyfaust/py-img-compose&#34;&gt;py-img-compose&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Surface Evolver 文档中文翻译及页面优化：&lt;a href=&#34;https://github.com/hyfaust/Surface-Evolver-Documents_zh&#34;&gt;Surface-Evolver-Documents_zh&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;基于&lt;a href=&#34;https://github.com/Rphone/zotero-tab-enhance&#34;&gt;Rphone/zotero-tab-enhance&lt;/a&gt;二次开发的Zotero标签页增强插件&lt;a href=&#34;https://github.com/hyfaust/zotero-tab-enhance&#34;&gt;hyfaust/zotero-tab-enhance&lt;/a&gt;，添加了一键收集、多选等功能，实施了一系列性能改进。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;awesome&#34;&gt;Awesome&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Grothendieck相关：&lt;a href=&#34;https://github.com/hyfaust/agrothendieck.github.io&#34;&gt;LINK1&lt;/a&gt;， &lt;a href=&#34;https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/&#34;&gt;Grothendieck Circle&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://kenbrakke.com/default.htm&#34;&gt;Ken Brakke&amp;rsquo;s Home Page&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

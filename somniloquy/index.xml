@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Somniloquies on Faust&#39;s Weblog</title>
+    <link>https://hyfaust.github.io/somniloquy/</link>
+    <description>Recent content in Somniloquies on Faust&#39;s Weblog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 17 Dec 2026 22:07:29 +0800</lastBuildDate><atom:link href="https://hyfaust.github.io/somniloquy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/20261217-220728-869/</link>
+      <pubDate>Thu, 17 Dec 2026 22:07:29 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/20261217-220728-869/</guid>
+      
+      <description>&lt;p&gt;我知道中质协很垃圾，但没想到这么垃圾&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/old-project/</link>
+      <pubDate>Thu, 17 Dec 2026 18:18:27 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/old-project/</guid>
+      
+      <description>&lt;p&gt;&lt;del&gt;几年前做的小项目，记录不充分，现在完全无法复现了。现在的我已经不清楚以前的我是怎么做到的了。&lt;/del&gt;
+下次一定写好开发日志。&lt;/p&gt;
+&lt;p&gt;找了一天成功复现，差点被AI带偏了。&lt;/p&gt;
+&lt;picture&gt;
+  &lt;source type=&#34;image/webp&#34; srcset=&#34;https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_afc6c2c062026c6e.webp 600w, https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_331768f0b59c2bef.webp 1200w, https://hyfaust.github.io/somniloquy/old-project/img_omp_hu_fb1bc289781372ff.webp 1335w&#34; sizes=&#34;(max-width: 648px) calc(100vw - 3rem), 600px&#34;&gt;
+  &lt;img src=&#34;https://hyfaust.github.io/somniloquy/old-project/img_omp.png&#34; alt=&#34;&#34; style=&#34;width: 600px; max-width: 100%; height: auto;&#34; decoding=&#34;async&#34;&gt;
+&lt;/picture&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/zizek/</link>
+      <pubDate>Sun, 13 Dec 2026 12:12:46 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/zizek/</guid>
+      
+      <description>&lt;picture&gt;
+  &lt;source type=&#34;image/webp&#34; srcset=&#34;https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_b57a496dcc8e0605.webp 400w, https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_62cfe0a66ebd728a.webp 800w, https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c_hu_7c57e6ee4d5b6cd8.webp 1200w&#34; sizes=&#34;(max-width: 448px) calc(100vw - 3rem), 400px&#34;&gt;
+  &lt;img src=&#34;https://hyfaust.github.io/somniloquy/zizek/2c888b7c02daa960ba5ae4c50911e04c.jpg&#34; alt=&#34;&#34; style=&#34;width: 400px; max-width: 100%; height: auto;&#34; decoding=&#34;async&#34;&gt;
+&lt;/picture&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://hyfaust.github.io/somniloquy/the-dispossessed/</link>
+      <pubDate>Sat, 12 Dec 2026 21:35:45 +0800</pubDate>
+      
+      <guid>https://hyfaust.github.io/somniloquy/the-dispossessed/</guid>
+      
+      <description>&lt;p&gt;I will go to Abbenay and unbuild walls with empty hands.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
